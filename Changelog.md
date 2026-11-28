@@ -1,1 +1,1 @@
-## What did the traffic light say to the car as it passed? "Don't look I'm changing!"
+## Why did the octopus beat the shark in a fight? Because it was well armed.
