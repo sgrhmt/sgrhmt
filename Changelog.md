@@ -1,1 +1,1 @@
-## Why did the octopus beat the shark in a fight? Because it was well armed.
+## This morning I was wondering where the sun was, but then it dawned on me.
