@@ -1,1 +1,1 @@
-## Why did the tree go to the dentist? It needed a root canal.
+## What did the calculator say to the student? You can count on me.
