@@ -1,1 +1,1 @@
-## What did one nut say as he chased another nut?  I'm a cashew!
+## Why does Norway have barcodes on their battleships? So when they get back to port, they can Scandinavian.
