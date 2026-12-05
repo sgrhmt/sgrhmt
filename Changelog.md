@@ -1,1 +1,1 @@
-## What did the calculator say to the student? You can count on me.
+## What did one nut say as he chased another nut?  I'm a cashew!
