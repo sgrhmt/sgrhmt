@@ -1,1 +1,1 @@
-## I couldn't get a reservation at the library. They were completely booked.
+## It’s hard to explain puns to kleptomaniacs, because they take everything literally.
