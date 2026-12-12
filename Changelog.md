@@ -1,1 +1,1 @@
-## It’s hard to explain puns to kleptomaniacs, because they take everything literally.
+## Parallel lines have so much in common. It’s a shame they’ll never meet.
