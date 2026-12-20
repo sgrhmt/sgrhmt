@@ -1,2 +1,1 @@
-## What is red and smells like blue paint?
-## Red paint!
+## Why do ducks make great detectives? They always quack the case.
