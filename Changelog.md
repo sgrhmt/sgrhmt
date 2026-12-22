@@ -1,1 +1,3 @@
-## When does a joke become a dad joke? When it becomes apparent.
+## What's the worst part about being a cross-eyed teacher?
+## 
+## They can't control their pupils.
