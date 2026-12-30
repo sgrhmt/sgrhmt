@@ -1,1 +1,1 @@
-## Why did the knife dress up in a suit? Because it wanted to look sharp
+## I tried to write a chemistry joke, but could never get a reaction.
