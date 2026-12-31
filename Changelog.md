@@ -1,1 +1,1 @@
-## I tried to write a chemistry joke, but could never get a reaction.
+## My dentist is the best, he even has a little plaque!
